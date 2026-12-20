@@ -47,4 +47,10 @@ El intérprete recibe un archivo y un flujo de bytes. El patrón está fijado en
 
 La [matriz de 26 afirmaciones](evidencia/matriz.tsv) distingue reproducción, evidencia histórica, inferencias y contraejemplos. La [procedencia](PROCEDENCIA.md) identifica cada programa y su licencia. Las [referencias](REFERENCIAS.md) señalan los pasajes originales de 1998, 2005 y 2010. El [manifiesto SHA-256](SHA256SUMS) cubre los archivos distribuidos.
 
-Esta edición local conserva ejemplos congelados y un verificador de bytes. Los laboratorios, generadores, binarios nativos y correspondencia privada quedan fuera. Los antecedentes que dependen de archivos de acceso restringido se identifican por separado.
+Esta edición conserva ejemplos congelados y un verificador de bytes. Los laboratorios, generadores, binarios nativos y correspondencia privada quedan fuera. Los antecedentes que dependen de archivos de acceso restringido se identifican por separado.
+
+### Licencias y cita
+
+La investigación y las anotaciones originales se publican bajo [CC BY 4.0](LICENSES/CC-BY-4.0.txt). El [verificador](verificar.py) se distribuye bajo [MIT](LICENSES/MIT.txt). Los ejemplos conservan sus licencias MIT o GPL-3.0-o-posterior. Consulta el [detalle por archivo](LICENSE.md).
+
+Para citar un resultado, indica el título de la obra, el año, el identificador de la [afirmación](evidencia/matriz.tsv) y el enlace permanente al commit consultado. Así se puede localizar la misma versión de los programas y los controles.

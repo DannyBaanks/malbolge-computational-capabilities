@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Comparar archivos fijos con stdout de una VM Classic externa. Linux, Python 3."""
 import argparse
 import hashlib

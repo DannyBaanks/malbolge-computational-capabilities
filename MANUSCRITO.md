@@ -1,6 +1,6 @@
 # Capacidades computacionales de Malbolge clásico. Estado, composición y autonomía
 
-Primera edición local · 20 de diciembre de 2026
+Primera edición · 20 de diciembre de 2026
 
 ## Resumen
 
