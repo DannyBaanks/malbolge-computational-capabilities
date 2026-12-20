@@ -1,0 +1,27 @@
+{
+  "info": {
+    "context": "reference/malbolge_org/cat.mal",
+    "delta": 1786,
+    "end_c": 7178,
+    "handoff_cell": 7281,
+    "new_cells": 7596,
+    "orig_cells": 9382,
+    "pad_len": 103,
+    "plan": {
+      "boot": "compact",
+      "borrow_penalty": 1,
+      "direct_gap": 18,
+      "joint_beam": 128,
+      "k": 19,
+      "nop_compress": false,
+      "restart_p1": 0.8,
+      "restart_p2": 0.9,
+      "seed": 9330
+    },
+    "preamble_ops": 7080,
+    "saved_cells": 1786
+  },
+  "reproduccion": true,
+  "total": 124,
+  "variables": 124
+}
