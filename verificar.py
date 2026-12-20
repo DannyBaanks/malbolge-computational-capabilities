@@ -36,7 +36,8 @@ def comparar(nombre, programa, entrada, esperado):
 
 cantidad = 0
 for serie, programa, n in [("cat", "CAT-grep.mal", 9), ("solo", "Malbolge-only.mal", 5),
-                           ("eco", "echo.mal", 2), ("marca", "CAT-stream.mal", 1)]:
+                           ("eco", "echo.mal", 2), ("marca", "CAT-stream.mal", 1),
+                           ("llamada", "saludar.mal", 1)]:
     for i in range(1, n + 1):
         caso = ROOT / "casos" / f"{serie}-{i:02}"
         comparar(caso.name, programa, caso.with_suffix(".in").read_bytes(),

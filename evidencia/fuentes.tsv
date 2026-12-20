@@ -1,0 +1,27 @@
+repositorio	rama	HEAD	origin	estado	primer_commit_alcanzable_por_fecha_de_autor	fecha_autor
+GENEALOGIA_MALBOLGE	main	e318b573835b52540150a7c520a6e275c17e2e55	local	sin cambios	e318b573835b52540150a7c520a6e275c17e2e55	2026-10-24
+Malbolge-Translator	master	0a654156fd12ce961bb548936b358ea2ee183ae5	https://github.com/DannyBaanks/Malbolge-Translator.git	sin cambios	3a9781992e0e0f5b3466913ff30a22eb28000d2f	2026-08-15
+Antivirusbolge	master	3411ac76247a341dbb0cf4541af5be266c30584f	https://github.com/DannyBaanks/Antivirusbolge.git	sin cambios	2116315624afd4dd41a0719ede0151224f76685b	2026-08-29
+Autobolge	master	ab9a9dce6d739dd504099de89ea669e579aa4435	https://github.com/DannyBaanks/Autobolge.git	sin cambios	9b4bd565f9cfc0b9d4fe6eade37a4408458f1367	2026-08-16
+Walbolge	master	ec41e7a1290fd59628638552c39b06985c7a2ac1	https://github.com/DannyBaanks/Walbolge.git	sin cambios	ae7208a09c0945928bde6988fcbc6e75d3d3bd7d	2026-08-19
+Malbolge-Engine	master	31aac7b05317b673960acefb00e6a1d1120ec027	https://github.com/DannyBaanks/Malbolge-Engine.git	sin cambios	a5a93e158e0e070311602db87bfc30a16d9d9441	2026-08-20
+malbolge-oracle	master	a7fef5f2151412cd23070f8fa42e66754e392f8e	https://github.com/DannyBaanks/malbolge-oracle.git	sin cambios	56d743d80d8304004dd3d5cb7ac8a052bd752813	2026-08-20
+malbolge-differential	master	2c23d486835c4790b8294c3442568a8e2b1d98af	https://github.com/DannyBaanks/malbolge-differential.git	sin cambios	9c14f3c4b84953ad81769a6480d9844c343dab36	2026-08-21
+Webolge	master	73592cbd57757c133a3ad69eea29cd43dba9df85	https://github.com/DannyBaanks/Webolge.git	sin cambios	183f9aef6015bbba21f3da2d783540800023cc14	2026-08-26
+MALPAD	master	c1db0367f1086ee5a0a0767262efe3de18f17842	https://github.com/DannyBaanks/MALPAD.git	sin cambios	01d385746bc953e8ffa658d5da29da6af581589e	2026-08-30
+MalboGost	master	79fa3e9096f41e493f39ab54342f70fcbaa73311	https://github.com/DannyBaanks/MalboGost.git	sin cambios	0f090a4b436018de4283916f2df996e17b5b29d3	2026-09-01
+meowbolge	master	a5e32ee93e4895d9add1bb4532f8d0af91f2ef3e	https://github.com/DannyBaanks/Meowbolge.git	sin cambios	625924972a97f2bc18a7c6465c6496a92081cb25	2026-09-02
+MALDOOM	master	f5b09ccbb8f5c6e703b92161b5a45eedf09640b0	https://github.com/DannyBaanks/MalDOOM.git	cambios locales	faf65bc94f62e4184b470867476ae345d60835b5	2026-09-03
+malbolge-anchuring	master	84b3aaf5a6429419358c642f0ce762fd0d47e040	https://github.com/DannyBaanks/MalbolgeAnchuring.git	sin cambios	33c5907e79761b837a60d581a95adc77372a4506	2026-09-05
+Rustbolge	master	aa1832761eb0056912c32a03affcb57973d59f97	https://github.com/DannyBaanks/Rustbolge.git	sin cambios	625691fc9a0adc05912184e8a1f19b7f9b39c2a2	2026-09-11
+MALBOLGE	master	a71cc9c8cad7c60f358869f8fa680e45641503ec	https://github.com/DannyBaanks/MALBOLGE.git	sin cambios	82076bea7750d821ccbb3e83242d8a17f2de9247	2026-09-17
+BolgeForge	master	a8f726b157bb4275d3b1ec7f0f958df8315a323c	https://github.com/DannyBaanks/BolgeForge.git	sin cambios	5a55b9b924c17bd35b0be24d32787ed6c4e4a4a8	2026-10-17
+MALBOLGE-MB-DATABASE	master	6426b2669c9b28612f6a09e2c83fe5c3cf7e5397	https://github.com/DannyBaanks/Malbolge-MB-Database.git	sin cambios	07d0c733e2158d1b7471d2984c676a81292806b2	2026-09-02
+Malbolge-PureEpoch	main	632059a05d44a62bccc5df8938a21eb9d5904704	https://github.com/DannyBaanks/Malbolge-PureEpoch.git	sin rastrear	1a8c13d30762b39fc1c2526155fdbcdfb5c543da	2026-10-25
+autoquine	main	add09182304d5ecdf6c2dab9ba914bfc5cef366c	https://github.com/DannyBaanks/autoquine.git	sin cambios	016d454029b3b875c52a27fe69e093e6c69e8005	2026-12-06
+malbolge-lisp	master	870d9a70973076388574701a5c5776cdf7be8f03	https://github.com/DannyBaanks/malbolge-lisp.git	sin cambios	11f3eaec725fea82a6d380173ddb3178727459b2	2020-08-12
+MalbolgeLispSlop	main	0adea4a2629d204ddefe738d0e49f0b059db4c7e	https://github.com/DannyBaanks/MalbolgeLispSlop.git	sin cambios	1194d7807ad562497f232cf9505970a5c2943596	2026-10-18
+MalbolgeFree	master	e26461be505c58931e94338f97619996b0999c83	https://github.com/DannyBaanks/MalbolgeFree.git	sin cambios	26e79c1c0bea222612a421327c2a4bbfae02bb9c	2026-09-05
+Benebolge	main	c34dff1f3dc48c7a5b39135c792e66e2388d28ee	local	sin cambios	0f175142c7a389bae27aa074ae215ba736e9b77d	2026-12-07
+MalbolGrep	main	426f8b6209f6704733943462beff2cab2ee397f0	https://github.com/DannyBaanks/MalbolGrep.git	sin cambios	00328105e590a0a72dbb7ab08bd2dad448def3d0	2026-12-20
+ZigGrep	main	55f7e6a0ed73e5128b2673808528bb70f59def40	https://github.com/DannyBaanks/ZiGrep.git	sin cambios	0179fc824e4c1ccbcb26009ab0e4b0d9bce007df	2026-11-08
