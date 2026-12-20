@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.mal -text -filter -diff
+*.hell -text -filter
+casos/* -text -filter -diff
+fuentes/* -text -filter

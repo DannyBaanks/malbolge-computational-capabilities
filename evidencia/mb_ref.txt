@@ -1,0 +1,19 @@
+cat-01 CAT-grep.mal rc=0 stderr= bytes=15 stdout=585843415458595a0a43414341540a OK
+cat-02 CAT-grep.mal rc=0 stderr= bytes=0 stdout= OK
+cat-03 CAT-grep.mal rc=0 stderr= bytes=18 stdout=434341540a43414341540a4341544341540a OK
+cat-04 CAT-grep.mal rc=0 stderr= bytes=11 stdout=5858584341540a4341540a OK
+cat-05 CAT-grep.mal rc=0 stderr= bytes=1 stdout=00 OK
+cat-06 CAT-grep.mal rc=0 stderr= bytes=5 stdout=4341540a00 OK
+cat-07 CAT-grep.mal rc=0 stderr= bytes=21 stdout=4341546162636465666768696a6b0a584341547a0a OK
+cat-08 CAT-grep.mal rc=0 stderr= bytes=0 stdout= OK
+cat-09 CAT-grep.mal rc=0 stderr= bytes=6 stdout=58584341540a OK
+solo-01 Malbolge-only.mal rc=0 stderr= bytes=18 stdout=4d616c626f6c67650a4d616c626f6c67650a OK
+solo-02 Malbolge-only.mal rc=0 stderr= bytes=27 stdout=4d616c626f6c67650a4d616c626f6c67650a4d616c626f6c67650a OK
+solo-03 Malbolge-only.mal rc=0 stderr= bytes=0 stdout= OK
+solo-04 Malbolge-only.mal rc=0 stderr= bytes=0 stdout= OK
+solo-05 Malbolge-only.mal rc=0 stderr= bytes=9 stdout=4d616c626f6c67650a OK
+eco-01 echo.mal rc=0 stderr= bytes=1 stdout=41 OK
+eco-02 echo.mal rc=0 stderr= bytes=1 stdout=a8 OK
+marca-01 CAT-stream.mal rc=0 stderr= bytes=4 stdout=54005400 OK
+quine quine.mal rc=0 stderr= bytes=53562 stdout=sha256=96b670b825372a0f41fa3b574d47457f92654b76411e5d5be4c438003087610e OK
+18 casos verificados
