@@ -184,3 +184,79 @@ El verificador de v2 parte de la imagen conocida y asume EOF. No valida por sí 
 | mb_ref 2 o timeout 124 | Presupuesto agotado. No acredita parada nativa ni refuta por sí solo una hipótesis. |
 
 Los archivos .in y .out incluyen casos de tamaño cero y otros sin LF final. No los edites con herramientas que añadan un terminador. Los programas están protegidos de conversión automática por [.gitattributes](.gitattributes).
+
+## Corpus de seis repositorios
+
+Esta comprobación opcional usa Git, Bash, Python 3, GCC y coreutils en Linux. Descarga seis revisiones públicas, incluidos los datos de investigación. Reserva 1 GiB de disco. Los árboles permanecen en una carpeta nueva bajo `.local`. Las rutas identifican los repositorios como aparecen en [fuentes.tsv](evidencia/fuentes.tsv). Para volver a usar la carpeta, conserva el valor de `base`.
+
+```bash
+set -e
+sha256sum --quiet -c SHA256SUMS
+mkdir -p .local
+base=$(mktemp -d "$PWD/.local/corpus.XXXXXXXX")
+echo "$base"
+for nombre in MALBOLGE MalbolgeFree MalbolgArt Malbolge-PureEpoch BolgeForge MALBOLGE-MB-DATABASE
+do
+  read -r rev url < <(awk -F '\t' -v n="$nombre" '$1==n {print $3, $4}' evidencia/fuentes.tsv)
+  dir="$base/$nombre"
+  git init -q "$dir"
+  git -C "$dir" fetch -q --depth=1 "$url" "$rev"
+  git -C "$dir" -c core.autocrlf=false checkout -q --detach "$rev"
+done
+for par in 15:1fa556c33997bbc6d302e99fcca98e938769923a 18:3d7b664ecef024c07cc6d0947aac71e0848effe9
+do
+  git -C "$base/BolgeForge" fetch -q --depth=1 https://github.com/DannyBaanks/BolgeForge.git "${par#*:}"
+  git -C "$base/BolgeForge" show "${par#*:}:artifacts/cat_compact.mal" > "$base/cat-k${par%:*}.mal"
+done
+(cd "$base" && sha256sum --quiet -c "$OLDPWD/evidencia/estudios.sha256")
+python3 verificar_corpus.py "$base"
+```
+
+La última línea esperada es `1141 rutas, 736 huellas, 24 compartidas, 18 informes`. Un cambio de fin de línea basta para interrumpir la prueba. Los dos Cat de otras revisiones se comprueban aparte y quedan fuera del recuento.
+
+```bash
+set -e
+cc -O2 "$base/BolgeForge/oracle/mb_ref.c" -o "$base/estricto"
+cc -O2 "$base/Malbolge-PureEpoch/vendor/olmstead_original.c" -o "$base/olmstead"
+python3 verificar_corpus.py "$base" --carga "$base/estricto" > "$base/carga.tsv"
+cmp "$base/carga.tsv" evidencia/carga.tsv
+python3 verificar_corpus.py "$base" --vm "$base/estricto" --estricto > "$base/estricto.tsv"
+cmp "$base/estricto.tsv" evidencia/corpus-mb_ref.tsv
+python3 verificar_corpus.py "$base" --vm "$base/olmstead" > "$base/olmstead.tsv"
+cmp "$base/olmstead.tsv" evidencia/corpus-olmstead.tsv
+```
+
+Cada `cmp` termina en silencio si coincide la tabla completa. La prueba de carga pasa presupuesto cero a mb_ref. El código 2 con `MAX_STEPS: 0` indica que llegó a la ejecución. El código 1 con `INVALID_OPCODE` identifica la primera celda rechazada. La batería de ejecución utiliza procesos nuevos, 20 segundos y 256 MiB por proceso. Los límites en [casos/corpus.tsv](casos/corpus.tsv) se pasan únicamente con `--estricto`. Las demás filas usan el presupuesto por defecto de mb_ref de 100 millones de pasos o el límite externo de tiempo en Olmstead. Evita pasar `--estricto` a Olmstead.
+
+### Reconstrucción y ciclos opcionales
+
+Desde la misma sesión, estos comandos usan herramientas del propio BolgeForge. Para los cuatro programas compara el resultado, el tamaño y las celdas ahorradas con [el registro](evidencia/reconstruccion.txt). Los tiempos varían. El quinto comando de reconstrucción corresponde al Cat publicado, con 7 080 operaciones de preámbulo y 124 variables instaladas. Los tres informes de ciclo deben ser idénticos.
+
+```bash
+(
+  set -e
+  pruebas="$PWD/evidencia"
+  cd "$base/BolgeForge"
+  export PYTHONDONTWRITEBYTECODE=1 MB_REF="$base/estricto"
+  for nombre in cat digital_root adder 99_bottles
+  do
+    python3 tools/resynthesize.py "$nombre" --check
+  done
+  python3 tools/build_compact_cat.py --check --json "$base/compacto.json"
+  python3 - "$base/compacto.json" "$pruebas/k19.json" <<'PY'
+import json, sys
+resultado, registro = (json.load(open(p)) for p in sys.argv[1:])
+estado = resultado.pop("handoff")
+if (resultado != registro["info"] or estado["variables_installed"] != registro["variables"]
+        or estado["variables_total"] != registro["total"]):
+    sys.exit("Diferencia en la reconstrucción de Cat")
+PY
+  for f in artifacts/truth_machine_*90b.mal docs/evidence/2026-10-25-truth-machine-v5/tm_independent_v5.mal
+  do
+    python3 tools/prove_truth_machine.py "$f" --json > "$base/${f##*/}.json"
+    cmp "$base/${f##*/}.json" "$pruebas/${f##*/}.json"
+  done
+)
+```
+
+Consulta el [estudio comparativo](CORPUS.md) para distinguir mediciones de esta edición de las trazas históricas.

@@ -4,7 +4,7 @@ Primera edición · 20 de diciembre de 2026
 
 ## Resumen
 
-Dos programas reciben los mismos veinte bytes. Uno devuelve una decisión por línea y otra al final del archivo. El otro imprime las dos líneas aceptadas. ¿Qué tuvo que cambiar dentro de Malbolge para que desapareciera la copia externa de líneas? Estudiamos esta pregunta mediante imágenes clásicas congeladas, tres ejecutores y una reconstrucción de sus antecedentes. En la imagen que selecciona líneas, la primera coincidencia debe completarse a más tardar en el sexto byte. Una segunda imagen emite únicamente coincidencias y admite en las pruebas un prefijo de 128 bytes. El contraste permite separar la memoria necesaria para reconocer un literal de la requerida para reproducir un prefijo. Otros estudios distinguen salida correcta, retorno de control y recurrencia exacta de estado.
+Dos programas reciben los mismos veinte bytes. Uno devuelve una decisión por línea y otra al final del archivo. El otro imprime las dos líneas aceptadas. ¿Qué tuvo que cambiar dentro de Malbolge para que desapareciera la copia externa de líneas? Estudiamos esta pregunta mediante imágenes clásicas congeladas, tres ejecutores y una reconstrucción de sus antecedentes. En la imagen que selecciona líneas, la primera coincidencia debe completarse a más tardar en el sexto byte. Una segunda imagen emite únicamente coincidencias y admite en las pruebas un prefijo de 128 bytes. El contraste permite separar la memoria necesaria para reconocer un literal de la requerida para reproducir un prefijo. El estudio de seis repositorios aporta otra comparación. Cuatro programas regenerados ocupan un 15,98 % menos de celdas que sus referencias y conservan las respuestas de la batería. Una variante de eco permite examinar por separado la fidelidad de un prefijo y la detección del fin de entrada.
 
 ## 1. Definiciones
 
@@ -91,6 +91,14 @@ El ejemplo de llamada de 39 932 bytes produce un saludo fijo. La distinción res
 La quine m=281 produce sus 53 562 bytes y para. Si un proceso la reinicia después, ese proceso decide cuántas generaciones existen. En cambio, Ouroboros v2 emite su fuente de 58 709 bytes repetidamente con entrada vacía. El verificador histórico recompilado compara memoria y registros al emitir el último byte de cada bloque, antes de la sustitución y del avance. Observa igualdad con la primera frontera en la 613, con A=10, C=28793 y D=28718. La traza que muestrea después del avance sitúa C y D una posición más adelante. Hay 41 733 783 684 pasos entre las fronteras comparadas. La prueba separada en mb_ref obtuvo tres copias y acabó por presupuesto. No se observó HALT allí.
 
 La igualdad completa y el determinismo con EOF estable permiten inferir repetición futura de esa trayectoria. La observación efectiva es finita. La salida no se ejecuta como una nueva máquina. El estudio de [representación 4D](GENEALOGIA.md) exige a su vez separar reconstrucción de bytes, igualdad tras normalizar y ejecución de instrucciones.
+
+### 4.5. Compresión y comportamiento observable
+
+El [estudio del corpus](CORPUS.md) compara imágenes por SHA-256 y mide su tamaño en bytes de archivo y en celdas iniciales. Las seis revisiones contienen 736 secuencias de bytes distintas entre las extensiones estudiadas. El cargador de BolgeForge admite 516 a presupuesto cero. Para contrastar comportamiento se fijó una selección de 41 imágenes distintas que incluye revisiones históricas y controles negativos. El [segundo verificador](verificar_corpus.py) compara las salidas y los códigos esperados con un límite externo de 20 segundos por proceso.
+
+La síntesis de Cat, Digital Root, Adder y 99 Bottles reduce de 120 555 a 101 285 la suma de celdas iniciales. Los cuatro resultados se reconstruyeron exactamente. En 115 entradas distribuidas entre las cuatro tareas, cada referencia y su versión comprimida satisfacen los mismos criterios en dos intérpretes. Cada ejecución sigue disponiendo de 59 049 palabras. El ahorro de celdas de fuente deja una región mayor a la inicialización automática de la VM.
+
+La rama posterior de Cat permite relacionar esta medición con el filtro de líneas. El eco de 7 596 celdas procesa un flujo de 65 536 bytes y termina en EOF porque puede emitir a medida que lee. Ese ensayo no mide capacidad para guardar 65 536 bytes. Por otra parte, el candidato reubicado de UNIECO conserva un prefijo de cuatro bytes y después emite copias de `a8`. Un protocolo que consumiera únicamente los primeros cuatro bytes ocultaría la diferencia de terminación. La prueba debe observar también qué llega después del último dato válido.
 
 ## 5. Discusión formal
 

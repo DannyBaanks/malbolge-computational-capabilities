@@ -44,7 +44,11 @@ El informe del 4 de octubre `MALBOLGE/evidence/READOUT_LINE_CONSOLIDADO.md` preg
 
 El 16 y 17 de octubre el registro de la base pasa de la quine m=284 a m=281 (`8132578`, `c9a188a`, `e7e82b2`). El archivo de 53 562 bytes de BolgeForge coincide con la copia de la base. Hoy se reproduce incluyendo los saltos de línea en dos ejecutores C. Esto establece una igualdad de archivos bajo esos ejecutores. La prioridad mundial queda fuera del estudio.
 
+El 18, [MalbolgeFree](CORPUS.md#5-qué-cambia-al-cambiar-de-máquina-o-de-entrada) documenta en F10 (`be39798`) que la quine de Lutter cambia de comportamiento al modificar la frontera de memoria. Ese mismo día BolgeForge registra cuatro compresiones (`b50355a`). El 20 repara la reconstrucción del sumador y de la raíz digital (`1dc5cb5`). El 22 aparecen dos formas de elevar un dígito al cuadrado y una variante de Truth Machine.
+
 La auditoría del 24 obliga a revisar el índice original. Los programas Conveyor de Fibonacci, primos y π tenían hashes distintos con y sin saltos de línea. Además, el entorno permisivo aceptaba instrucciones que el cargador estricto rechaza. Se conserva el [rechazo en la celda 1](evidencia/recorrido.tsv) de las tres imágenes en mb_ref. El nombre del archivo tampoco indica si se calculó una sucesión o se materializó texto conocido.
+
+Entre el 24 y el 26, [Cat pasa de 7 972 a 7 690 y a 7 596 celdas](CORPUS.md#3-la-trayectoria-de-cat). MalbolgArt (`2123d56`, día 25) conserva la traza del primero. En paralelo registra las direcciones de las cinco quines de BolgeForge y la de Lutter. Los conjuntos de PureEpoch permiten comprobar la estructura compartida de tres de ellas. El día 25 BolgeForge también conserva una Truth Machine de 120 celdas con el mismo período observado en la de 90.
 
 El 25, PureEpoch separa restaurar una celda lógica de restaurar la máquina física. M1 incorpora registro de respaldo, decisión y reintento acotado. M2 y M3 estudian continuidad durante dos y tres épocas en la misma instancia. Los controles de `VERDICT.md` muestran por qué una salida final correcta puede ocultar una restauración que nunca ocurrió. En esta rama ya hay un vínculo material con la base, que incorpora el corpus en `ab8d34e`.
 
@@ -62,6 +66,8 @@ La línea de control de la base pasa por lectura repetida, pila de dos posicione
 | P14 y compilador v0, 24 de noviembre | Una función de salida literal se invoca y devuelve el control. El compilador genera instancias de uso único. |
 
 El saludo de la demo es el ejemplo posterior `classic_hola_tontos_v1`. En su traza se comprueban los saltos 20048 → 20069 y 20606 → 20050. La prueba anterior P14 usaba otro mapa. Conservar ambas revisiones evita mezclar los contadores y posiciones de dos programas que miden lo mismo.
+
+El 7 de noviembre la utilidad Cat de PureEpoch (`98a4bac`) conserva la imagen de 7 972 celdas. El 11, la base distingue el eco de esa referencia y la variante reubicada de UNIECO (`84e83e0`). Esta última sigue emitiendo el byte bajo de EOF al agotar la entrada. La [comparación con ABCD](CORPUS.md#3-la-trayectoria-de-cat) enlaza el problema semántico de agosto con la composición de programas de noviembre.
 
 ### El caso del bucle mal clasificado
 

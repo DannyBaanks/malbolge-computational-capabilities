@@ -25,6 +25,12 @@ Para localizar el origen de los tres derivados, véanse [atribución de MalbolGr
 - **Revisiones.** El inventario registra el estado del directorio en el corte consultado. El primer commit alcanzable por fecha de autor puede ser una importación. En MALDOOM había una excepción local preparada y en PureEpoch evidencia no rastreada. Se tomaron los archivos versionados. El directorio local ZigGrep corresponde al remoto ZiGrep. Su HEAD local adelantaba la referencia origin/main `25857079780800f834cf128c42b34c644aa6d499`. No se presupone correspondencia entre ese HEAD y el ejecutable instalado.
 - **Acceso.** Una revisión local permite auditar el origen, sin garantizar que cada remoto sirva todos sus objetos. La parte validada para terceros se identifica por los comandos de la guía. Las demás fuentes son antecedentes o comprobaciones de esta edición. Ninguna se carga implícitamente en verificar.py.
 
+## Corpus comparativo externo
+
+Los seis árboles y las dos versiones anteriores de Cat se consultan en origen. El [estudio](CORPUS.md) enlaza revisiones inmutables. Las tablas incluyen metadatos, casos, mediciones y diagnósticos. El programa m=281 ya incluido en esta edición conserva su aviso original. La [guía](GUIA.md#corpus-de-seis-repositorios) descarga los otros materiales en un directorio local excluido de la publicación.
+
+Se conserva la atribución del [catálogo de referencias de BolgeForge](https://github.com/DannyBaanks/BolgeForge/blob/a8f726b157bb4275d3b1ec7f0f958df8315a323c/reference/malbolge_org/README.md) a Matthias Lutter, Andrew Cooke, Sakai e Iizawa según el ejemplo. La Truth Machine de 90 bytes procede de [Weird Glyphs](https://codegolf.stackexchange.com/a/277557), CC BY-SA 4.0 según [la ficha de procedencia](https://github.com/DannyBaanks/BolgeForge/blob/a8f726b157bb4275d3b1ec7f0f958df8315a323c/docs/provenance/truth_machine_90b.json). El ejemplo de cuadrado derivado de LMAO permanece en su [directorio de origen](https://github.com/DannyBaanks/BolgeForge/tree/a8f726b157bb4275d3b1ec7f0f958df8315a323c/experiments/square_0_9_lmao_oracle) y la [referencia FizzBuzz](https://github.com/angel-p57/malbolge/tree/b2d278d36e65d66574d435d4cfeb1560b79ed593) se acredita a angel_p_57. Las licencias de esta edición cubren las aportaciones originales indicadas en [LICENSE.md](LICENSE.md).
+
 ## Apéndice de variantes
 
 | Rama | Diferencia que impide transferir el resultado directamente a Classic |
