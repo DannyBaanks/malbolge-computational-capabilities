@@ -1,0 +1,9 @@
+  progress: ep=100/613 steps=6819273645 elapsed=15.34s
+  progress: ep=200/613 steps=13638519345 elapsed=30.50s
+  progress: ep=300/613 steps=20457765045 elapsed=45.60s
+  progress: ep=400/613 steps=27277010745 elapsed=61.64s
+  progress: ep=500/613 steps=34096256445 elapsed=78.62s
+  progress: ep=600/613 steps=40915502145 elapsed=95.49s
+H3a=TRUE! EXACT 0/59049 FULL-STATE RECURRENCE AT EPOCH 613 === EPOCH 1 (period=612, step=41802004086, dstep=41733783684, a=10 c=28793 d=28718)!
+  progress: ep=613/613 steps=41802004086 elapsed=97.46s
+DONE: 613/613 EXACT EPOCHS (97.46s, 41802004087 steps, H3a_hit_ep=613, 0/59049 strict Olmstead 1998)
