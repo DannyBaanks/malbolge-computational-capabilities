@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Para citar la investigación, utiliza la referencia al manuscrito de DannyBaanks."
+title: "Capacidades computacionales de Malbolge clásico. Estado, composición y autonomía"
+authors:
+  - name: DannyBaanks
+    website: https://github.com/DannyBaanks
+repository-code: https://github.com/DannyBaanks/malbolge-computational-capabilities
+date-released: 2026-12-20
+preferred-citation:
+  type: report
+  authors:
+    - name: DannyBaanks
+      website: https://github.com/DannyBaanks
+  title: "Capacidades computacionales de Malbolge clásico. Estado, composición y autonomía"
+  year: 2026
+  url: https://github.com/DannyBaanks/malbolge-computational-capabilities/blob/main/MANUSCRITO.md

@@ -1,5 +1,7 @@
 # Qué conserva un programa Malbolge al hacerlo más corto
 
+**Investigación · [DannyBaanks](https://github.com/DannyBaanks)** · [Créditos de esta edición](MANUSCRITO.md)
+
 **Corte del 20 de diciembre de 2026.** El Cat de 7 972 celdas aparece como programa de BolgeForge, caso de geometría en MalbolgArt, utilidad de PureEpoch y referencia funcional de UNIECO. Su SHA-256 permite seguir la misma imagen entre los cuatro estudios. El Cat publicado después ocupa 7 596 celdas. Reproduce las mismas ocho entradas de esta edición. Para atribuirle la geometría del anterior haría falta medirlo de nuevo.
 
 [Reproducir](GUIA.md#corpus-de-seis-repositorios) · [Inventario por ruta](evidencia/corpus.tsv) · [Imágenes ejecutadas](evidencia/seleccion.tsv) · [Casos](casos/corpus.tsv) · [Resultados estrictos](evidencia/corpus-mb_ref.tsv) · [Resultados de Olmstead](evidencia/corpus-olmstead.tsv)

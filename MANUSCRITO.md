@@ -1,6 +1,10 @@
 # Capacidades computacionales de Malbolge clásico. Estado, composición y autonomía
 
+**Autor de la investigación · [DannyBaanks](https://github.com/DannyBaanks)**
+
 Primera edición · 20 de diciembre de 2026
+
+DannyBaanks dirigió la investigación y definió las preguntas de este estudio. Para preparar esta edición utilizó Codex como asistente de redacción, organización de fuentes y reproducción de pruebas. La [procedencia](PROCEDENCIA.md) detalla las contribuciones de terceros.
 
 ## Resumen
 

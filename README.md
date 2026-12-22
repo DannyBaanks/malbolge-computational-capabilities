@@ -1,6 +1,10 @@
 # Capacidades computacionales de Malbolge clásico
 ## Estado, composición y autonomía
 
+**Investigación y dirección del proyecto · [DannyBaanks](https://github.com/DannyBaanks)**
+
+Codex colaboró en la organización de la evidencia, la redacción y la verificación de los ejemplos.
+
 **¿Quién decide qué línea imprimir?** En la misma entrada, un programa de Malbolge devuelve cuatro marcas y otro devuelve las dos líneas seleccionadas. La diferencia es dónde se conservan los bytes leídos antes de conocer el resultado.
 
 [Recorrido desde E31-A hasta MalbolGrep](GENEALOGIA.md) · [Corpus de seis repositorios](CORPUS.md) · [Manuscrito](MANUSCRITO.md) · [Guía de reproducción](GUIA.md) · [Índice de evidencia](EVIDENCIA.md)
@@ -57,4 +61,6 @@ Esta edición conserva ejemplos congelados y dos verificadores de bytes. Los lab
 
 La investigación y las anotaciones originales se publican bajo [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Los verificadores [de ejemplos](verificar.py) y [del corpus](verificar_corpus.py) se distribuyen bajo [MIT](LICENSES/MIT.txt). Los ejemplos conservan sus licencias MIT o GPL-3.0-o-posterior. Consulta el [detalle por archivo](LICENSE.md).
 
-Para citar un resultado, indica el título de la obra, el año, el identificador de la [afirmación](evidencia/matriz.tsv) y el enlace permanente al commit consultado. Así se puede localizar la misma versión de los programas y los controles.
+> DannyBaanks (2026). [Capacidades computacionales de Malbolge clásico. Estado, composición y autonomía](MANUSCRITO.md).
+
+Para citar un resultado concreto, añade el identificador de la [afirmación](evidencia/matriz.tsv) y el enlace permanente al commit consultado. Los [datos de la cita](CITATION.cff) están disponibles en formato CFF.
